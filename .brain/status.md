@@ -4,9 +4,9 @@
 Written by the referee's status.block from the ledger. A hand edit of this block is replaced in the
 next cycle and recorded as a status_edited event.
 
-- Cycle: "46294855869-1"
+- Cycle: "46301463225-1"
 - Last decision: "reject"
-- Base age: 894666 s since genesis
-- Brake: released, 964780 of 1000000 micro-USD spent
+- Base age: 900320 s since genesis
+- Brake: released, 982608 of 1000000 micro-USD spent
 - Human touches: 1
 <!-- /status.block -->
